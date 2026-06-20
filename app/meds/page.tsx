@@ -21,6 +21,9 @@ import {
   MedicationDraft,
 } from "@/lib/types";
 
+// In a real app, the user ID would come from authentication context
+// For this demo, we use a fixed ID to keep things simple
+
 const DEMO_USER_ID = "demo-user";
 
 type SuggestedFields = {
