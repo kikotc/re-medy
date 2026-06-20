@@ -18,7 +18,7 @@ export default function BottomNav() {
   const pathname = usePathname();
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 px-4 pb-3 md:hidden">
+    <nav className="fixed bottom-0 left-0 right-0 z-50 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] md:hidden">
       <div className="mx-auto flex max-w-md items-center justify-around rounded-full border border-white/15 bg-white/5 px-4 py-3 shadow-lg backdrop-blur-xl">
         {leftTabs.map((tab) => {
           const isActive = pathname === tab.href;

@@ -238,7 +238,7 @@ export default function AddMedicationForm({
           onChange={(e) =>
             setValues((prev) => ({ ...prev, time: e.target.value }))
           }
-          className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-white focus:border-white/25 focus:bg-white/10 transition-all outline-none"
+          className="block w-full min-h-11 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-base leading-normal text-white focus:border-white/25 focus:bg-white/10 transition-all outline-none appearance-none"
         />
       </div>
 
